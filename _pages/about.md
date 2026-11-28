@@ -501,14 +501,14 @@ Research & Exchange Experiences
 
 -->
 
-
-Internships
+<!-- open it when needed -->
+<!-- Internships
 ======
-{: #internships .hp-section-heading }
+{: #internships .hp-section-heading } -->
 
-<div class="hp-card" style="display:flex; align-items:flex-start; padding:1em;">
+<!-- <div class="hp-card" style="display:flex; align-items:flex-start; padding:1em;"> -->
   <!-- <div class="hp-icon-box">Co.<br>Name</div> -->
-  <div class="hp-card-main">
+  <!-- <div class="hp-card-main">
     <div class="hp-card-head">
       <div style="font-weight:bold; font-size:1.05em; color:var(--hp-body-text);">Western Securities Co., Ltd.(China)</div>
       <div class="hp-corner-contact">
@@ -522,7 +522,7 @@ Internships
       Conducting analytical experiments on high frequency data and developing high-effectiveness data for future experiments.
     </div>
   </div>
-</div>
+</div> -->
 
 <!-- INTERNSHIP TEMPLATE:
 
